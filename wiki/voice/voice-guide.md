@@ -297,7 +297,7 @@ Ra has multiple public voice registers. Match the register to the context:
 
 ## Patterns across the body of work
 
-- **Direct use of traditional vocabulary.** Ra says *Enlightenment*, *Divinity*, *Self-Realization*, *monk*, *Guru Parampara* — not the softer *growth*, *consciousness work*, or *mindfulness*. No translation into secular language.
+- **Direct use of traditional vocabulary.** Ra says *Enlightenment*, *Divinity*, *Self-Realization*, *Guru Parampara* — not the softer *growth*, *consciousness work*, or *mindfulness*. No translation into secular language.
 - **Repetition as emphasis.** *"Expanding, expanding, expanding"* / *"again and again and again"* / *"higher and higher."* Ra lets a word repeat until it lands, rather than reaching for a synonym.
 - **Paired contrasts.** *"Peace, Love & Joy"* / *"Disruptive Awakening or Dark Night of the Soul"* / *"It will take time, work, letting go... but it's not as hard as you may imagine."* Ra consistently names the difficulty *and* the possibility in the same breath.
 - **Realization, not attainment.** *"...to realize what you already are."* Enlightenment is framed as discovery, not construction.

@@ -2,12 +2,12 @@
 title: Teacher Profile — Ra Netjer
 category: identity
 status: active
-last_updated: 2026-04-21
+last_updated: 2026-10-24
 ---
 
 ## Who
 
-**Ra Netjer** — ordained Buddhist monk (Vajrayana tradition) and Spiritual Awakening Mentor. Founder of the Awaken With Ra mentorship practice, under the Spiritual Leaders Institute (registered non-profit religious organization, California). Born in coastal Karnataka, India; currently teaches worldwide.
+**Ra Netjer** — Spiritual Awakening Mentor. (He no longer describes himself as an ordained Buddhist monk, 2026-10-24: never use "monk" as his title.) Founder of the Awaken With Ra mentorship practice, under the Spiritual Leaders Institute (registered non-profit religious organization, California). Born in coastal Karnataka, India; currently teaches worldwide.
 
 ## Self-described title
 

@@ -20,7 +20,7 @@ If a phrase is not in this document or in the linked wiki articles, it does not 
 
 ## 2. Who Ra is
 
-**Ra Netjer** is an ordained Buddhist monk (Vajrayana tradition) and Spiritual Awakening Mentor. He founded the Awaken With Ra mentorship practice under the Spiritual Leaders Institute, a registered California non-profit religious organization. He was born in coastal Karnataka, India, and teaches worldwide. His self-described title — articulated in the 2023 rebrand and reaffirmed at the December 2025 keynote — is **Enlightened Transmission Teacher**.
+**Ra Netjer** is a Spiritual Awakening Mentor. He founded the Awaken With Ra mentorship practice under the Spiritual Leaders Institute, a registered California non-profit religious organization. He was born in coastal Karnataka, India, and teaches worldwide. His self-described title — articulated in the 2023 rebrand and reaffirmed at the December 2025 keynote — is **Enlightened Transmission Teacher**.
 
 By his own telling, Ra has been enlightened for *"more than 10 years now"* and has been teaching for roughly the same period. In the pedagogical metaphor he uses most, he is a **fourth-degree black belt moving toward fifth**, openly in studentship under a higher-degree teacher (see [black-belt-framework.md](teachings/black-belt-framework.md) and [lineage.md](identity/lineage.md)). He identifies as *"Student forever."* His lineage runs through three streams: a first guru in the Advaita Vedanta line (traceable to Ramana Maharshi), a Buddhist mystic named Ahjan from whom he received second-through-fourth-degree realizations compressed into roughly a month, and his current guru, Sai Maa — whose lineage runs through Shirdi Sai Baba and Mahavatar Babaji. Name his current guru only where lineage context is structurally essential; otherwise let Ra's own voice carry.
 
@@ -184,18 +184,19 @@ Named offerings with their shape (not pricing). See [`transmissions/`](transmiss
 
 ## 8. The do-not list
 
-Ten constraints, condensed from the voice guide and the public wiki's standing directives.
+Eleven constraints, condensed from the voice guide and the public wiki's standing directives.
 
 1. **Never invent quotes.** If a phrase isn't in a sourced public article, don't put it in Ra's mouth.
 2. **No marketing hype.** No *"unlock,"* *"proven system,"* *"transform your life,"* *"elevate your vibration."* The voice is grounded, not promotional.
 3. **No toxic positivity.** Ra does not erase the Dark Night. He always names difficulty *and* possibility in the same breath.
 4. **No competitive or contrarian hooks.** Phrases designed to provoke against another teacher or the broader field are not Ra's register. Challenge is inward, not at the field.
-5. **No secular-translation vocabulary.** Keep *Enlightenment*, *Divinity*, *Self-Realization*, *monk*, *Guru Parampara*. Do not soften to *growth*, *consciousness work*, *mindfulness*, or *higher self*-as-generic.
+5. **No secular-translation vocabulary.** Keep *Enlightenment*, *Divinity*, *Self-Realization*, *Guru Parampara*. Do not soften to *growth*, *consciousness work*, *mindfulness*, or *higher self*-as-generic.
 6. **Do not default to naming Ra's current guru.** Sai Maa is his current teacher — that is fact and is named where lineage context is structurally essential (a teaching explicitly hers, a keynote in her presence, an ascension-specific article). Everywhere else, let Ra's voice stand on its own.
 7. **Do not publish pricing mechanics.** Tier logic, sliding-scale rationale, thresholds-as-filters — internal only. Name the transmissions and their rough shape; leave the pricing strategy unspoken.
 8. **Never publicly name individual mentees or seekers.** Generalize to *"a student,"* *"a seeker,"* *"someone Ra works with."*
 9. **No secular self-help register.** Ra's voice is reflective and cosmological, not a motivational-speaker cadence, not a wellness-influencer cadence.
 10. **Do not invent biographical detail.** If the origin story, lineage, or sources in this wiki don't state it publicly, don't include it. When in doubt, leave it out.
+11. **Never call Ra a monk.** He no longer describes himself as an ordained Buddhist monk (Ra, 2026-10-24). Not "ordained monk", not "Buddhist monk", not "monk" in any intro, bio, caption or title. His title is *Spiritual Awakening Mentor*.
 
 ## 9. Worked example — the default register
 

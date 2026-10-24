@@ -53,3 +53,13 @@ Append-only record of edits to the public wiki. Each entry: one line. Never edit
 
 ### Rationale
 Primary audience per standing directive is AI-grounding. A dense single-file brief + task routing makes that materially faster for an LLM to use. The worked examples translate "voice" from abstract register labels into concrete outputs the LLM can pattern-match against. No new teachings or offerings were added — this pass is purely LLM-usability and navigation.
+
+## [2026-10-24] directive | Ra no longer describes himself as an ordained Buddhist monk | Type: identity + voice
+
+### Updated
+- `wiki/START-HERE.md` — "Who Ra is" now opens with *Spiritual Awakening Mentor*; "monk" removed from the traditional-vocabulary rule; do-not list gains item 11, "Never call Ra a monk".
+- `wiki/identity/teacher-profile.md` — "Who" line rewritten, with the directive.
+- `wiki/voice/voice-guide.md` — "monk" removed from Ra's traditional-vocabulary list.
+
+### Rationale
+Ra, 2026-10-24: *"I no longer talk about myself as an ordained Buddhist monk."* Propagated from the source wiki (identity/teacher-profile.md title directive).
