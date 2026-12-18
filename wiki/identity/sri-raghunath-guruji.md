@@ -19,7 +19,7 @@ From the public video:
 
 > *"Raghunath Guruji lived his life joyously helping more than a million people with health, happiness and peace of mind by reviving the ancient healing art and science of Amruth Chikitsa with the guidance and blessings of Shirdi Sai Baba."*
 
-Shirdi Sai Baba is also the root lineage guru of Sai Maa — Ra's family healing tradition and his current guru's lineage share the same ultimate root. A significant lineage convergence.
+Shirdi Sai Baba is also the root lineage guru of Sai Maa — Ra's family healing tradition and Sai Maa's lineage share the same ultimate root. A significant lineage convergence.
 
 ## Origin story — businessman to healer
 

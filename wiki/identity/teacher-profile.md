@@ -44,7 +44,7 @@ Ra explicitly does *not* position as the highest teacher. He names himself a mid
 
 - **Enlightened** for 10+ years: *"more than 10 years now"*
 - **Teaching** for 10-11 years: *"teaching around the same time, 10 or 11 years"*
-- **Currently still a student** — actively learning from his current guru, Sai Maa
+- **Still a student**, a "student forever" — he has gone back to studying in the lineage of Buddhist mysticism, to go deeper in it. Sai Maa is no longer his guru; she is one of the many teachers he learned from (directive 2026-12-09)
 - **Identifies as:** *"Student forever."*
 
 This dual teacher-and-student posture — authoritative in mentorship, openly learning from a higher-degree teacher — is one of the most distinctive features of how Ra holds his authority.

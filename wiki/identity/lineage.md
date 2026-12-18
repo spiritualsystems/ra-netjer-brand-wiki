@@ -64,7 +64,9 @@ Ahjan was known for **public, wrathful corrections** — a pedagogical move that
 
 Ahjan healed from the cancer and has since withdrawn from active teaching.
 
-### Sai Maa — current guru, 10+ degree master
+### Sai Maa — one of Ra's teachers, 10+ degree master
+
+> **Correction (directive 2026-12-09).** Sai Maa is no longer Ra's guru; she is one of the many teachers he learned from, and he still loves and respects her and continues to learn from her in other ways. He has gone back to studying in the lineage of Buddhist mysticism, to go deeper in it. Where this page speaks of her as his guru in the present tense, in dated notes or quotes, that was true at that date only. Never describe her as the teacher Ra studies with now.
 
 From satsang:
 
@@ -74,7 +76,7 @@ From satsang:
 
 **Sai Maa's lineage** traces to **Shirdi Sai Baba** (her root lineage guru, through Satya Sai Baba's parampara). **Mahavatar Babaji** is also named in her lineage, particularly as the teacher who gave her ascension work.
 
-Ra is actively, currently studying with Sai Maa. He has attended her **Journey of Profound Healing** program and continues to learn from her. She is an active teacher for him — he is simultaneously a teacher to his mentees and a student of hers.
+Ra studied with Sai Maa as her student and attended her **Journey of Profound Healing** program. He still loves and respects her and continues to learn from her in other ways.
 
 ## How Ra positions himself within this chain
 

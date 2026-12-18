@@ -15,7 +15,7 @@ Ra frames his own realization as three sequential contributions from his three g
 
 1. **First guru (Advaita Vedanta)** — *"first gate of enlightenment"* — mind-based, clinical, non-dual recognition. Powerful but incomplete.
 2. **Ahjan (Buddhist)** — navel-chakra grounding, warrior-of-light pragmatism, personal-power stabilization.
-3. **Sai Maa (current guru)** — **heart-bhakti**, complete immersion in divine love.
+3. **Sai Maa (one of his teachers; no longer his guru, directive 2026-12-09)** — **heart-bhakti**, complete immersion in divine love.
 
 Ra to sangha:
 

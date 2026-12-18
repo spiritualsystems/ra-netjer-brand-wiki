@@ -2,7 +2,7 @@
 
 ## In one paragraph
 
-**Ra Netjer** is an Enlightened Transmission Teacher who mentors **Awakening Souls** through Dark Night, Disruptive Awakening, and plateau periods toward the realization of what they already are. His mission: *"uplift the consciousness of the world by making enlightenment commonplace."* His tagline: *"Remember who you are, awaken the guru within."* His teaching voice is **grounded, reflective, lineage-acknowledging** — never marketing-hyped. He offers weekly satsangs, a free I AM Community, a paid Integrated Awakening Program, free application-based 1-on-1 spiritual consultations, retreats at places of power, and keynote / podcast / summit appearances. Three lineage streams shape his teaching: Advaita Vedanta (first guru), Buddhist mysticism (Ahjan, second teacher), and his current guru's heart-bhakti / ascension work.
+**Ra Netjer** is an Enlightened Transmission Teacher who mentors **Awakening Souls** through Dark Night, Disruptive Awakening, and plateau periods toward the realization of what they already are. His mission: *"uplift the consciousness of the world by making enlightenment commonplace."* His tagline: *"Remember who you are, awaken the guru within."* His teaching voice is **grounded, reflective, lineage-acknowledging** — never marketing-hyped. He offers weekly satsangs, a free I AM Community, a paid Integrated Awakening Program, free application-based 1-on-1 spiritual consultations, retreats at places of power, and keynote / podcast / summit appearances. Three lineage streams shape his teaching: Advaita Vedanta (first guru), Buddhist mysticism (Ahjan, second teacher), and the heart-bhakti / ascension work of Sai Maa, a later teacher who is no longer his guru.
 
 ## Why this wiki exists
 
@@ -18,7 +18,7 @@ This wiki exists so that **AI tools and human contributors can draft content in 
 Then draft. A few non-negotiables:
 
 - **Never invent quotes.** If a phrase isn't in a sourced article, don't put it in Ra's mouth. Paraphrase in the same register instead.
-- **Do not default to lineage name-drops.** Name Ra's current guru only when the lineage context is essential — see the standing directives in [CLAUDE.md](CLAUDE.md).
+- **Do not default to lineage name-drops.** Name Sai Maa, who is no longer Ra's guru, only when the lineage context is essential — see the standing directives in [CLAUDE.md](CLAUDE.md).
 - **Do not publish pricing mechanics.** Name the transmissions and their rough shape; leave pricing strategy out.
 - **Avoid marketing-hype vocabulary.** No *"unlock,"* *"proven system,"* *"transform your life."* Use the direct vocabulary — *Enlightenment, Divinity, Self-Realization*.
 - **Run the finished draft past the voice guide's "do not" list** before finalizing.

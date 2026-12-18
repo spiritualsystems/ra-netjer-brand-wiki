@@ -36,7 +36,7 @@ The posture: receptivity *first*, teaching *second*. Attendees are not shown up 
 
 ### The mantra — *Om Jai Jai Sai Ma*
 
-Repeated multiple times per satsang; invokes Ra's current guru, Sai Maa. Using this mantra in the community is a living acknowledgment that Ra's work is *inside a lineage* — not a standalone brand. Attendees routinely greet each other and Ra with *"Om Jai Jai Sai Ma"* + *"Namaste."*
+Repeated multiple times per satsang; invokes Sai Maa, one of Ra's teachers (no longer his guru; directive 2026-12-09). Using this mantra in the community is a living acknowledgment that Ra's work is *inside a lineage* — not a standalone brand. Attendees routinely greet each other and Ra with *"Om Jai Jai Sai Ma"* + *"Namaste."*
 
 ### Hand-raising norm
 
@@ -76,7 +76,7 @@ The structural argument for mixing: earlier-stage seekers witness what's coming;
 
 ## Cross-lineage openness
 
-A distinctive feature: Ra's community routinely includes students who also study with his own current guru, with other teachers, or who belong to other lineage communities. Ra explicitly welcomes this. The community is not possessive — it does not require exclusive affiliation.
+A distinctive feature: Ra's community routinely includes students who also study with Sai Maa, with other teachers, or who belong to other lineage communities. Ra explicitly welcomes this. The community is not possessive — it does not require exclusive affiliation.
 
 Everyone is there because the field is the point, not which teacher's name is on the container.
 

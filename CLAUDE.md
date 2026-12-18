@@ -30,6 +30,7 @@ This repository is the **public brand wiki** for the Ra Netjer mentorship and sp
 
 - **Primary audience: AI-grounding / context.** This wiki exists so AI tools (and the humans working alongside them) can draft content in Ra's voice without inventing anything. Public-facing readability is secondary to AI-usability — articles should be dense, specific, well-sourced, with the verbatim phrasing preserved.
 - **Speak about Sai Maa only when relevant — intentionally, consciously, not unnecessarily.** Do not default to naming her in articles that don't require lineage context. When she is named, it should carry a reason: a teaching she authored that Ra is transmitting, a lineage point that needs citation, a specific public keynote. Otherwise, articles stand on Ra's own voice.
+- **Sai Maa is no longer Ra's guru (user directive 2026-12-09).** Sai Maa is no longer Ra's guru; she is one of the many teachers he learned from, and he still loves and respects her and continues to learn from her in other ways. He has gone back to studying in the lineage of Buddhist mysticism, to go deeper in it. Never write that she is the guru or teacher Ra has now, and name no teacher or school for his present study.
 - **Retreat pricing logic is internal-only.** Do not publish the mechanics behind tier-pricing (barrier-as-alignment-filter, sliding-scale rationale, tier thresholds as filtering tools). Name the transmissions and their rough shape; leave the pricing strategy out.
 
 ## Directory structure

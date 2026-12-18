@@ -6,7 +6,7 @@ That file is the single-page brand-context brief — **read it in full before dr
 
 ## Brand snapshot
 
-**Ra Netjer** is an Enlightened Transmission Teacher who mentors Awakening Souls through Dark Night, Disruptive Awakening, and plateau periods. Mission: *"Uplift the consciousness of the world by making enlightenment commonplace."* Tagline: *"Remember who you are, awaken the guru within."* Three lineage streams: Advaita Vedanta (first guru), Buddhism (Ahjan, second teacher), heart-bhakti / ascension (current guru). Voice: grounded, reflective, lineage-acknowledging — never marketing-hyped. Audience: not beginners — practitioners who've *"already gone through the basics"* and need help navigating a deeper opening.
+**Ra Netjer** is an Enlightened Transmission Teacher who mentors Awakening Souls through Dark Night, Disruptive Awakening, and plateau periods. Mission: *"Uplift the consciousness of the world by making enlightenment commonplace."* Tagline: *"Remember who you are, awaken the guru within."* Three lineage streams: Advaita Vedanta (first guru), Buddhism (Ahjan, second teacher), heart-bhakti / ascension (Sai Maa, a later teacher; no longer his guru). Voice: grounded, reflective, lineage-acknowledging — never marketing-hyped. Audience: not beginners — practitioners who've *"already gone through the basics"* and need help navigating a deeper opening.
 
 ## Task-oriented routing — "if drafting X, open Y"
 
@@ -40,7 +40,7 @@ Grouped by category. One line per article.
 ## identity/
 - [Teacher Profile — Ra Netjer](identity/teacher-profile.md) — Who Ra is, his title, role, positioning, operating principles.
 - [Origin Story — From Silicon Valley to Mentorship](identity/origin-story.md) — Public arc: Good Shepherd childhood, actor/photographer phase, 6-month CS in 20 days, Silicon Valley, Mangalore walking meditation + Indian village kundalini, calling.
-- [Lineage — The Teachers Behind Ra](identity/lineage.md) — Familial + guru streams. First guru (Advaita), Ahjan (Buddhist mystic), current guru; adjacent traditions.
+- [Lineage — The Teachers Behind Ra](identity/lineage.md) — Familial + guru streams. First guru (Advaita), Ahjan (Buddhist mystic), Sai Maa (a later teacher, no longer his guru); adjacent traditions.
 - [Sri Raghunath Guruji — Ra's Father and First Teacher](identity/sri-raghunath-guruji.md) — Founder of Sai Datta Peetha ("Temple of Success") in Bangalore; Amruth Chikitsa healing tradition; Ra's appointment as Shakthi Kumar (2022-09).
 - [Mission & Values](identity/mission-and-values.md) — Mission ("uplift the consciousness of the world by making enlightenment commonplace"), tagline ("Remember who you are, awaken the guru within"), core promise, operating values, what the practice is *not*.
 - [YouTube Channel — Awaken with Ra Netjer](identity/youtube-channel.md) — Public YouTube output catalog: long-teachings, shorts, satsangs, livestreams, guided meditations, podcasts, retreats, keynote.
