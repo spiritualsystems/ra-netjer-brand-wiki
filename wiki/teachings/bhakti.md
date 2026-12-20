@@ -19,7 +19,7 @@ Ra frames his own realization as three sequential contributions from his three g
 
 Ra to sangha:
 
-> *"When I was enlightened with Advaita Vedanta… it was like the beginning, the first step into enlightenment, the first gate of enlightenment. And at the same time, there's a lot of this heart element that's not really expressed there… My work with Ajahn was very navel chakra. He was like, you have to be a warrior of light. Get things done, build your personal power, be a mystic… But when I come today, what I experienced with Sai Maa was bhakti, true bhakti, which is complete immersion in love, complete immersion in divine love, where because of that love, the energy flows between the teacher and the student so much more."*
+> *"When I was enlightened with Advaita Vedanta… it was like the beginning, the first step into enlightenment, the first gate of enlightenment. And at the same time, there's a lot of this heart element that's not really expressed there… My work with Ahjan was very navel chakra. He was like, you have to be a warrior of light. Get things done, build your personal power, be a mystic… But when I come today, what I experienced with Sai Maa was bhakti, true bhakti, which is complete immersion in love, complete immersion in divine love, where because of that love, the energy flows between the teacher and the student so much more."*
 
 ## Bhakti defined — *enjoyment*, not worship
 
