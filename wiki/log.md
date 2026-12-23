@@ -66,3 +66,5 @@ Ra, 2026-10-24: *"I no longer talk about myself as an ordained Buddhist monk."* 
 
 ## [2026-12-18] update | User directive (2026-12-09): Sai Maa is no longer Ra's guru | Touched: START-HERE.md, community/i-am-community.md, identity/lineage.md, identity/sri-raghunath-guruji.md, identity/teacher-profile.md, index.md, teachings/bhakti.md, teachings/correction-as-blessing.md, teachings/places-of-power.md, voice/voice-guide.md
 Ra's ruling of 9 December 2026: Sai Maa is no longer Ra's guru; she is one of the many teachers he learned from, and he still loves and respects her and continues to learn from her in other ways. He has gone back to studying in the lineage of Buddhist mysticism, to go deeper in it. Every present-tense line that called her the guru or teacher he has now was corrected; dated source notes and quotes stay as recorded, with a correction note at the top of the Sai Maa sections. Standing directive added to CLAUDE.md.
+
+## [2026-12-22] update | User directive (2026-12-09), one more line: Sai Maa is listed as one of the teachers Ra learned from, the wording of the front page since 2026-12-18 | Touched: teachings/ascension-as-applied-enlightenment.md

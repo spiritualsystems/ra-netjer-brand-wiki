@@ -49,7 +49,7 @@ Ra distinguishes Sai Maa's ascension work from Shirdi Sai Baba's healing (the ro
 
 The lineage of body-enlightenment work:
 - **Shirdi Sai Baba** (root) — psychic surgery for physical healing
-- **Sai Maa** (current) — enlightenment-of-cells / ageless-deathless-diseaseless framing
+- **Sai Maa** (one of the teachers Ra learned from) — enlightenment-of-cells / ageless-deathless-diseaseless framing
 - **Ra** (downstream) — ascension-as-applied-enlightenment synthesis
 
 ## Related
